@@ -1,0 +1,1 @@
+specify → clarify → plan → tasks → implement

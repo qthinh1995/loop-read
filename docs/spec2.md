@@ -1,0 +1,5 @@
+/speckit.specify Build the Smart Dictionary and personalized Reminder List for LoopRead.
+- Smart Dictionary: Users can search single words, idioms, collocations, or phrasal verbs. Results display the definition, part of speech, IPA pronunciation, audio pronunciation playback, direct translation in the user's native language, and 2–3 natural example sentences calibrated to the user's target CEFR level. Include a one-tap button to save the entry to the Reminder List at Remember Level 1.
+- Reminder List: A searchable, filterable vocabulary bank displaying all saved words and phrases. Users can filter by Remember Level (1–5), date added, or topic.
+- Mastery Scale (1–5): Level 1 (New/Forgotten), Level 2 (Struggling), Level 3 (Familiar), Level 4 (Strong), Level 5 (Mastered).
+- Example History Log: Tapping any saved word opens its details and a list of all example sentences associated with it (both initial dictionary examples and future examples appended from Daily Readings). Users can manually adjust the Remember Level or delete entries.

@@ -1,0 +1,5 @@
+/speckit.specify Build user authentication, onboarding profile setup, and AI settings for LoopRead.
+- Auth: Email/password signup and sign-in, plus optional Google OAuth.
+- Onboarding: New users set their target English CEFR level (A1, A2, B1, B2, C1, or C2), native language (e.g., Vietnamese), and multi-select interesting topics (e.g., Technology, Travel, Cooking, Business, Gaming, Movies). Users can update these later in Settings.
+- AI Settings (BYOK): Users can add, update, or remove their personal Google AI Studio (Gemini) API key. On save, validate the key via a lightweight test request and show a clear status badge (Active, Invalid Key, or Quota Exceeded). Keys must be encrypted server-side and never displayed in plaintext again.
+- Free Quota Fallback: Users without a personal key—or whose key hits a rate limit—automatically fall back to a limited daily free quota powered by the platform's master key, with a clear usage counter in Settings (e.g., "3/5 free AI actions used today").

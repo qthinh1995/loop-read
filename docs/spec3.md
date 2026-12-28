@@ -1,0 +1,5 @@
+/speckit.specify Build the Daily Reading Generator and AI Voice playback for LoopRead.
+- Adaptive Generation: Once per day (or on demand), generate a short reading passage (story, article, or dialogue) that prioritizes words/phrases from the user's Reminder List with Remember Levels 1 and 2, weaves them naturally into a theme from the user's Interesting Topics, and matches their target CEFR level.
+- AI Voice (TTS): Generate natural AI voice narration for the passage using Gemini audio output or a dedicated TTS provider. Cache the generated audio per reading ID so replays do not re-bill. Include controls for play/pause, rewind 5s, playback speed (0.75x, 1x, 1.25x), and highlighted text synced to playback.
+- Interactive Tap-to-Lookup: While reading, users can tap or select any word or phrase inside the passage to open a floating lookup card showing its native translation, CEFR example, and a one-tap button to save it to their Reminder List.
+- Automatic Example Enrichment: Immediately after generating a passage, automatically extract the sentence containing each target word/phrase and append it to that word's Example History Log in the Reminder List.
